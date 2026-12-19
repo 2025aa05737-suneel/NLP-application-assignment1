@@ -1,0 +1,46 @@
+id,category,input,reference,is_control
+1,Subject-verb agreement,My brother don't like spicy food.,My brother doesn't like spicy food.,0
+2,Subject-verb agreement,The books on the shelf is dusty.,The books on the shelf are dusty.,0
+3,Subject-verb agreement,There is many reasons to learn Python.,There are many reasons to learn Python.,0
+4,Subject-verb agreement,She and her sister is travelling to Delhi.,She and her sister are travelling to Delhi.,0
+5,Subject-verb agreement,The quality of these products are poor.,The quality of these products is poor.,0
+6,Subject-verb agreement,I are a student of engineering.,I am a student of engineering.,0
+7,Verb tense and aspect,Yesterday we go to the market.,Yesterday we went to the market.,0
+8,Verb tense and aspect,I am living here since 2015.,I have been living here since 2015.,0
+9,Verb tense and aspect,When I will arrive I will call you.,When I arrive I will call you.,0
+10,Verb tense and aspect,She didn't went to school.,She didn't go to school.,0
+11,Verb tense and aspect,Last week they have visited the museum.,Last week they visited the museum.,0
+12,Verb tense and aspect,He have went to the market yesterday.,He went to the market yesterday.,0
+13,Article and determiner,I saw elephant in the zoo.,I saw an elephant in the zoo.,0
+14,Article and determiner,He is best player in the team.,He is the best player in the team.,0
+15,Article and determiner,She bought a umbrella yesterday.,She bought an umbrella yesterday.,0
+16,Article and determiner,I need an advice about my career.,I need advice about my career.,0
+17,Preposition,He is good in mathematics.,He is good at mathematics.,0
+18,Preposition,We arrived to the airport at noon.,We arrived at the airport at noon.,0
+19,Preposition,She is married with a doctor.,She is married to a doctor.,0
+20,Preposition,The meeting is on 5 pm.,The meeting is at 5 pm.,0
+21,Preposition,She depends of her parents.,She depends on her parents.,0
+22,Pronoun agreement,The girl lost his umbrella.,The girl lost her umbrella.,0
+23,Pronoun agreement,Me and my friend went to the park.,My friend and I went to the park.,0
+24,Pronoun agreement,Her and I are good friends.,She and I are good friends.,0
+25,Word order,Where he is going?,Where is he going?,0
+26,Word order,I like very much this song.,I like this song very much.,0
+27,Word order,She always is late for class.,She is always late for class.,0
+28,Word order,Never I have seen such a beautiful place.,Never have I seen such a beautiful place.,0
+29,Singular/plural noun,He has three brother.,He has three brothers.,0
+30,Singular/plural noun,Many childs were playing outside.,Many children were playing outside.,0
+31,Singular/plural noun,The mans are waiting outside.,The men are waiting outside.,0
+32,Singular/plural noun,We visited several city in Europe.,We visited several cities in Europe.,0
+33,Singular/plural noun,All the furnitures were new.,All the furniture was new.,0
+34,Control,Did he go to the market this morning?,Did he go to the market this morning?,1
+35,Control,Let it go before it hurts you.,Let it go before it hurts you.,1
+36,Control,She is an honest and hardworking engineer.,She is an honest and hardworking engineer.,1
+37,Control,The news of the day is not good.,The news of the day is not good.,1
+38,Control,Every student must bring their own laptop.,Every student must bring their own laptop.,1
+39,Control,The results of the study were published last year.,The results of the study were published last year.,1
+40,Control,I have lived in Hyderabad for ten years.,I have lived in Hyderabad for ten years.,1
+41,Control,He read the report yesterday and sent his comments.,He read the report yesterday and sent his comments.,1
+42,Control,We are building an NLP model for grammar correction.,We are building an NLP model for grammar correction.,1
+43,Control,The list of items is on the table.,The list of items is on the table.,1
+44,Control,If it rains tomorrow we will stay at home.,If it rains tomorrow we will stay at home.,1
+45,Control,Neither the teacher nor the students were late.,Neither the teacher nor the students were late.,1

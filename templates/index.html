@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grammar Error Correction</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <h1>Grammar Error Correction</h1>
+      <p class="lede">Paste English text. Each sentence is checked, errors are marked and named, and a correction is suggested.</p>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="input-col" aria-labelledby="input-h">
+      <h2 id="input-h">Your text</h2>
+      <label class="sr-only" for="text">Text to check</label>
+      <textarea id="text" rows="12" spellcheck="false" maxlength="5000"
+        placeholder="Type or paste one or more sentences, for example: She go to college every day."></textarea>
+      <div class="count-row">
+        <span id="count" class="muted">0 / 5000 characters</span>
+        <button type="button" id="sample" class="link">Insert example text</button>
+      </div>
+
+      <div class="mode">
+        <label for="mode">Correction method</label>
+        <select id="mode">
+          <option value="t5_guarded" {% if default_mode == 't5_guarded' %}selected{% endif %}>T5 model with overcorrection guard</option>
+          <option value="t5_raw" {% if default_mode == 't5_raw' %}selected{% endif %}>T5 model, no guard</option>
+          <option value="rules" {% if default_mode == 'rules' %}selected{% endif %}>Rule-based (works without the model)</option>
+        </select>
+      </div>
+
+      <div class="actions">
+        <button type="button" id="check" class="primary">Check Grammar</button>
+        <button type="button" id="clear" class="secondary">Clear</button>
+      </div>
+      <p id="error" class="error" role="alert" hidden></p>
+    </section>
+
+    <section class="output-col" aria-labelledby="output-h" aria-live="polite">
+      <div class="output-head">
+        <h2 id="output-h">Proofread</h2>
+        <button type="button" id="copy" class="link" hidden>Copy corrected text</button>
+      </div>
+      <p id="summary" class="summary"></p>
+      <div id="results" class="results">
+        <p class="empty">Results appear here. Enter some text and select Check Grammar.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

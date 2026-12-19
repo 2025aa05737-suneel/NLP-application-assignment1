@@ -1,0 +1,46 @@
+id,category,input,reference,hypothesis,outcome,detected_categories,rejected_by_guard,errant_hypothesis_edits,errant_reference_edits
+1,Subject-verb agreement,My brother don't like spicy food.,My brother doesn't like spicy food.,My brother doesn't like spicy food.,correct,Subject-verb agreement,,R:VERB:SVA: do->does,R:VERB:SVA: do->does
+2,Subject-verb agreement,The books on the shelf is dusty.,The books on the shelf are dusty.,The books on the shelf are dusty.,correct,Subject-verb agreement,,R:VERB:SVA: is->are,R:VERB:SVA: is->are
+3,Subject-verb agreement,There is many reasons to learn Python.,There are many reasons to learn Python.,There are many reasons to learn Python.,correct,Subject-verb agreement,,R:VERB:SVA: is->are,R:VERB:SVA: is->are
+4,Subject-verb agreement,She and her sister is travelling to Delhi.,She and her sister are travelling to Delhi.,She and her sister are travelling to Delhi.,correct,Subject-verb agreement,,R:VERB:SVA: is->are,R:VERB:SVA: is->are
+5,Subject-verb agreement,The quality of these products are poor.,The quality of these products is poor.,The quality of these products is poor.,correct,Subject-verb agreement,,R:VERB:SVA: are->is,R:VERB:SVA: are->is
+6,Subject-verb agreement,I are a student of engineering.,I am a student of engineering.,I am a student of engineering.,correct,Subject-verb agreement,,R:MORPH: are->am,R:MORPH: are->am
+7,Verb tense and aspect,Yesterday we go to the market.,Yesterday we went to the market.,Yesterday we went to the market.,correct,Verb tense and aspect,,R:VERB:TENSE: go->went,R:VERB:TENSE: go->went
+8,Verb tense and aspect,I am living here since 2015.,I have been living here since 2015.,I am living here since 2015.,missed error,No error found,,,R:VERB:TENSE: am->have been
+9,Verb tense and aspect,When I will arrive I will call you.,When I arrive I will call you.,When I will arrive I will call you.,missed error,No error found,,,U:VERB:TENSE: will->
+10,Verb tense and aspect,She didn't went to school.,She didn't go to school.,She didn't go to school.,correct,Verb tense and aspect,,R:VERB:FORM: went->go,R:VERB:FORM: went->go
+11,Verb tense and aspect,Last week they have visited the museum.,Last week they visited the museum.,Last week they visited the museum.,correct,Verb tense and aspect,,U:VERB:TENSE: have->,U:VERB:TENSE: have->
+12,Verb tense and aspect,He have went to the market yesterday.,He went to the market yesterday.,He went to the market yesterday.,correct,Verb tense and aspect,,U:VERB:TENSE: have->,U:VERB:TENSE: have->
+13,Article and determiner,I saw elephant in the zoo.,I saw an elephant in the zoo.,I saw elephants in the zoo.,wrong or partial correction,Singular/plural noun,,R:NOUN:NUM: elephant->elephants,M:DET: ->an
+14,Article and determiner,He is best player in the team.,He is the best player in the team.,He is the best player in the team.,correct,Article and determiner,,M:DET: ->the,M:DET: ->the
+15,Article and determiner,She bought a umbrella yesterday.,She bought an umbrella yesterday.,She bought an umbrella yesterday.,correct,Article and determiner,,R:DET: a->an,R:DET: a->an
+16,Article and determiner,I need an advice about my career.,I need advice about my career.,I need advice about my career.,correct,Article and determiner,,U:DET: an->,U:DET: an->
+17,Preposition,He is good in mathematics.,He is good at mathematics.,He is good in mathematics.,missed error,No error found,,,R:PREP: in->at
+18,Preposition,We arrived to the airport at noon.,We arrived at the airport at noon.,We arrived to the airport at noon.,missed error,No error found,,,R:PREP: to->at
+19,Preposition,She is married with a doctor.,She is married to a doctor.,She is married with a doctor.,missed error,No error found,,,R:PREP: with->to
+20,Preposition,The meeting is on 5 pm.,The meeting is at 5 pm.,The meeting is on 5 pm.,missed error,No error found,,,R:PREP: on->at
+21,Preposition,She depends of her parents.,She depends on her parents.,She depends on her parents.,correct,Preposition,,R:PREP: of->on,R:PREP: of->on
+22,Pronoun agreement,The girl lost his umbrella.,The girl lost her umbrella.,The girl lost his umbrella.,missed error,No error found,,,R:DET: his->her
+23,Pronoun agreement,Me and my friend went to the park.,My friend and I went to the park.,Me and my friend went to the park.,missed error,No error found,,,U:PRON: Me->; R:WO: and my friend->My friend and; M:PRON: ->I
+24,Pronoun agreement,Her and I are good friends.,She and I are good friends.,Her and I are good friends.,missed error,No error found,,,R:PRON: Her->She
+25,Word order,Where he is going?,Where is he going?,Where is he going?,correct,Word order,,R:WO: he is->is he,R:WO: he is->is he
+26,Word order,I like very much this song.,I like this song very much.,I like very much this song.,missed error,No error found,,,R:WO: very much this song->this song very much
+27,Word order,She always is late for class.,She is always late for class.,She always is late for class.,missed error,No error found,,,R:WO: always is->is always
+28,Word order,Never I have seen such a beautiful place.,Never have I seen such a beautiful place.,Never have I seen such a beautiful place.,correct,Word order,,R:WO: I have->have I,R:WO: I have->have I
+29,Singular/plural noun,He has three brother.,He has three brothers.,He has three brothers.,correct,Singular/plural noun,,R:NOUN:NUM: brother->brothers,R:NOUN:NUM: brother->brothers
+30,Singular/plural noun,Many childs were playing outside.,Many children were playing outside.,Many children were playing outside.,correct,Singular/plural noun,,R:NOUN:INFL: childs->children,R:NOUN:INFL: childs->children
+31,Singular/plural noun,The mans are waiting outside.,The men are waiting outside.,The men are waiting outside.,correct,Singular/plural noun,,R:NOUN: mans->men,R:NOUN: mans->men
+32,Singular/plural noun,We visited several city in Europe.,We visited several cities in Europe.,We visited several cities in Europe.,correct,Singular/plural noun,,R:NOUN:NUM: city->cities,R:NOUN:NUM: city->cities
+33,Singular/plural noun,All the furnitures were new.,All the furniture was new.,All the furnitures were new.,missed error,No error found,,,R:NOUN:INFL: furnitures->furniture; R:VERB:SVA: were->was
+34,Control,Did he go to the market this morning?,Did he go to the market this morning?,Did he go to the market this morning?,correct,No error found,,,
+35,Control,Let it go before it hurts you.,Let it go before it hurts you.,Let it go before it hurts you.,correct,No error found,,,
+36,Control,She is an honest and hardworking engineer.,She is an honest and hardworking engineer.,She is an honest and hardworking engineer.,correct,No error found,,,
+37,Control,The news of the day is not good.,The news of the day is not good.,The news of the day is not good.,correct,No error found,,,
+38,Control,Every student must bring their own laptop.,Every student must bring their own laptop.,Every student must bring their own laptop.,correct,No error found,,,
+39,Control,The results of the study were published last year.,The results of the study were published last year.,The results of the study were published last year.,correct,No error found,,,
+40,Control,I have lived in Hyderabad for ten years.,I have lived in Hyderabad for ten years.,I have lived in Hyderabad for ten years.,correct,No error found,,,
+41,Control,He read the report yesterday and sent his comments.,He read the report yesterday and sent his comments.,He read the report yesterday and sent his comments.,correct,No error found,,,
+42,Control,We are building an NLP model for grammar correction.,We are building an NLP model for grammar correction.,We are building an NLP model for grammar correction.,correct,No error found,,,
+43,Control,The list of items is on the table.,The list of items is on the table.,The list of items is on the table.,correct,No error found,,,
+44,Control,If it rains tomorrow we will stay at home.,If it rains tomorrow we will stay at home.,If it rains tomorrow we will stay at home.,correct,No error found,"->, (Stylistic punctuation / lower-casing change)",,
+45,Control,Neither the teacher nor the students were late.,Neither the teacher nor the students were late.,Neither the teacher nor the students were late.,correct,No error found,,,
